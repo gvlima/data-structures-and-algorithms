@@ -15,7 +15,7 @@ Building each structure brings theory closer to practice, the complexity of an o
 - [x] Insertion sort
 - [ ] Selection sort
 - [ ] Bubble sort
-- [ ] Merge sort
+- [x] Merge sort
 - [ ] Quicksort
 - [ ] Heapsort
 

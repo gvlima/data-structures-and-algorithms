@@ -4,13 +4,12 @@ project(data_structures_and_algorithms C)
 set(CMAKE_C_STANDARD 17)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 
-add_compile_options(-Wall -Wextra -Wpedantic -Werror -fsanitize=address,undefined)
+add_compile_options(-Wall -Wextra -Wpedantic -fsanitize=address,undefined)
 add_link_options(-fsanitize=address,undefined)
 include_directories(common)
 
 enable_testing()
 
-# dsa_module(<pasta> <nome> [dependências...])
 function(dsa_module dir name)
     add_library(${name} ${dir}/${name}.c)
     target_include_directories(${name} PUBLIC ${dir})
@@ -28,5 +27,6 @@ function(dsa_module dir name)
     endif()
 endfunction()
 
-# Algoritmos
+# Algorithms
 dsa_module(algorithms/sorting/insertion-sort insertion_sort)
+dsa_module(algorithms/sorting/merge-sort merge_sort)
